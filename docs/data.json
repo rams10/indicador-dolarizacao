@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T21:53:53.000745-03:00",
+  "updated_at": "2026-12-21T23:49:21.431588-03:00",
   "source": {
     "name": "Banco Central do Brasil — SGS série 1",
     "description": "Taxa de câmbio livre: dólar americano (venda), frequência diária",
@@ -13,30 +13,12 @@
     "threshold_pct": 5.0
   },
   "latest": {
-    "date": "2026-12-17",
-    "close": 5.7256,
+    "date": "2026-12-21",
+    "close": 5.6759,
     "max_12m": 5.9708,
-    "drop_pct": 4.1067
+    "drop_pct": 4.939
   },
   "history": [
-    {
-      "date": "2025-12-17",
-      "close": 5.5093,
-      "max_12m": 6.2086,
-      "drop_pct": 11.2634
-    },
-    {
-      "date": "2025-12-18",
-      "close": 5.5283,
-      "max_12m": 6.2086,
-      "drop_pct": 10.9574
-    },
-    {
-      "date": "2025-12-19",
-      "close": 5.516,
-      "max_12m": 6.2086,
-      "drop_pct": 11.1555
-    },
     {
       "date": "2025-12-22",
       "close": 5.5389,
@@ -1518,6 +1500,18 @@
       "close": 5.7256,
       "max_12m": 5.9708,
       "drop_pct": 4.1067
+    },
+    {
+      "date": "2026-12-18",
+      "close": 5.6807,
+      "max_12m": 5.9708,
+      "drop_pct": 4.8586
+    },
+    {
+      "date": "2026-12-21",
+      "close": 5.6759,
+      "max_12m": 5.9708,
+      "drop_pct": 4.939
     }
   ]
 }
